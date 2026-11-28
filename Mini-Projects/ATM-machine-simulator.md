@@ -2,11 +2,11 @@
 
 ## Guide
 
-    What to build: A console menu where a user enters a PIN (with a maximum of 3 attempts) and can check their balance, deposit money, withdraw money (preventing overdrafts), or exit.
+What to build: A console menu where a user enters a PIN (with a maximum of 3 attempts) and can check their balance, deposit money, withdraw money (preventing overdrafts), or exit.
 
-    Selection focus: switch statement for menu navigation; if-else for validating PIN attempts and checking sufficient balance.
+Selection focus: switch statement for menu navigation; if-else for validating PIN attempts and checking sufficient balance.
 
-    Repetition focus: A do-while loop to keep returning to the main menu until the user selects "Exit," plus a for or while loop to count failed PIN attempts.
+Repetition focus: A do-while loop to keep returning to the main menu until the user selects "Exit," plus a for or while loop to count failed PIN attempts.
 
 ### 1st iteration code
 ```cpp
