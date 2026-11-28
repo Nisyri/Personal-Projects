@@ -16,117 +16,61 @@ using namespace std;
 
 
 int main ()
-
 {
+    int balance = 1000;
+    int pinNo = 123456;
+    int userinput;
+    int attempt = 3;
+    int business;
+    int moneyIn;
+    int moneyOut;
 
-int balance = 1000;
+    cout << "Welcome to Bank A Berhad. Please Enter Your Pin Number (6 PIN) : ";
+    cin >> userinput;
 
-int pinNo = 123456;
+    if ( userinput == pinNo)
+    {
+        cout << "Correct PIN. Welcome User. Please choose your business today: ";
+        cout << "Press 1 = Outstanding balance \n2 = Deposit money\n3 = Withdraw money ";
 
-int userinput;
+        switch(business) {
+        case 1:
+            cout << "Outstanding balance\n";
+            cout << "Your balance is RM" << balance << ".\n";
+            break;
+        case 2:
+            cout << "Deposit money\n";
+            cout << "Enter amount of money you want to deposit (RM): ";
+            cin >> moneyIn;
+            balance += moneyIn;
+            break;
+        case 3:
+            cout << "Withdraw money\n";
+            cout << "Enter amount of money you want to withdraw (RM): ";
+            cin >> moneyOut;
+            balance += moneyOut;
+            break;
+        default: "Exit.\n";
+            break;
+        }
+    }
+    else
+    {
+        cout << "Wrong PIN. You have " << attempt << " attempt left.\n";
+        while (attempt > 0)
+        {
+            cout << "Enter PIN again :" << endl;
+            cin >> userinput;
 
-int attempt = 3;
-
-int business;
-
-int moneyIn;
-
-int moneyOut;
-
-
-
-cout << "Welcome to Bank A Berhad. Please Enter Your Pin Number (6 PIN) : ";
-
-cin >> userinput;
-
-
-if ( userinput == pinNo)
-
-{
-
-cout << "Correct PIN. Welcome User. Please choose your business today: ";
-
-cout << "Press 1 = Outstanding balance \n2 = Deposit money\n3 = Withdraw money ";
-
-
-switch(business) {
-
-case 1:
-
-cout << "Outstanding balance\n";
-
-cout << "Your balance is RM" << balance << ".\n";
-
-break;
-
-case 2:
-
-cout << "Deposit money\n";
-
-cout << "Enter amount of money you want to deposit (RM): ";
-
-cin >> moneyIn;
-
-balance += moneyIn;
-
-
-break;
-
-case 3:
-
-cout << "Withdraw money\n";
-
-cout << "Enter amount of money you want to withdraw (RM): ";
-
-cin >> moneyOut;
-
-balance += moneyOut;
-
-break;
-
-default: "Exit.\n";
-
-break;
-
+            if (userinput == pinNo)
+                break;
+            else
+                attempt--;
+        }
+    cout << "Maximum attempt used. Please wait 24 hours to try again.";
 }
-
-
-}
-
-else
-
-{
-
-cout << "Wrong PIN. You have " << attempt << " attempt left.\n";
-
-while (attempt > 0)
-
-{
-
-cout << "Enter PIN again :" << endl;
-
-cin >> userinput;
-
-
-if (userinput == pinNo)
-
-break;
-
-else
-
-attempt--;
-
-}
-
-cout << "Maximum attempt used. Please wait 24 hours to try again.";
-
-}
-
-
 cout << "Thank you for using our services.";
-
 return 0;
-
 }
 ```
 
